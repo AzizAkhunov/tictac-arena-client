@@ -8,7 +8,7 @@ export async function startSignalRConnection() {
   }
 
   connection = new signalR.HubConnectionBuilder()
-    .withUrl(`${import.meta.env.VITE_API_BASE_URL}/api/hubs/game`)
+    .withUrl(`${import.meta.env.VITE_API_BASE_URL}/hubs/game`)
     .withAutomaticReconnect()
     .build()
 
