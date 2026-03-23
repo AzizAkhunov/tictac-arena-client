@@ -92,7 +92,7 @@ export default function WelcomePage() {
               <label className="mb-2 block text-sm text-slate-300">Player name</label>
               <input
                 type="text"
-                placeholder="Aziz"
+                placeholder="Name"
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 className="w-full rounded-2xl border border-white/10 bg-slate-950/50 px-4 py-3 text-white outline-none transition focus:border-cyan-400/60"
